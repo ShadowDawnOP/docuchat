@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What does the document say about chunking strategy?",
+    "expected_page": 2,
+    "expected_keywords": ["chunk", "relevance"],
+    "should_be_found": true
+  },
+  {
+    "question": "What does RAG combine according to the document?",
+    "expected_page": 1,
+    "expected_keywords": ["retriever", "language model"],
+    "should_be_found": true
+  },
+  {
+    "question": "What does the document say about evaluation?",
+    "expected_page": 3,
+    "expected_keywords": ["evaluation", "test set"],
+    "should_be_found": true
+  },
+  {
+    "question": "What programming language is used to build this project?",
+    "expected_page": null,
+    "expected_keywords": [],
+    "should_be_found": false
+  }
+]
