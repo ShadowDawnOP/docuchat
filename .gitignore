@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Vector DB storage (regenerated from source PDFs, not something we version)
+chroma_db/
+
+# Uploaded documents (user data, not project code)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS/editor noise
+.DS_Store
+.vscode/
